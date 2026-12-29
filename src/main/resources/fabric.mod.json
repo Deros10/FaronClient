@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "faronclient",
+  "version": "${version}",
+  "name": "FaronClient",
+  "description": "Nowoczesny klient PvP & HUD dla Minecraft 1.21.4",
+  "authors": ["Faron"],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "pl.faron.client.FaronClient"
+    ]
+  },
+  "mixins": [
+    "faronclient.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
